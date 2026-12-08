@@ -13,7 +13,7 @@ Priority topics include:
 * Using AI to simulate and predict listener responses to music, e.g. emotion, beauty, and pleasure;
 * Using AI to model the dynamics of music popularity through multimodal data (e.g. music audio, album art, social media, listening histories);
 * Using AI to support music learning, practice, and musicianship training;
-* AI-generated music in the real world: distribution, diversity, and listener perception.
+* Understanding AI-generated music in the real world: distribution, diversity, and listener perception.
 
 Other topics will also be considered provided they fit the Centre’s research interests. For more details, see our [PhD topics page](/applicants/phd/#topics).
 
