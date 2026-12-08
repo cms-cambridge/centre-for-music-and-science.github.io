@@ -1764,6 +1764,15 @@ img {
   margin-bottom: 16px;
 }
 
+.event-detail-content ul,
+.event-detail-content ol {
+  margin: 0 0 16px 24px;
+}
+
+.event-detail-content li {
+  margin-bottom: 8px;
+}
+
 /* ===== Publications List Page ===== */
 .publications-list-page {
   padding-top: 100px;
