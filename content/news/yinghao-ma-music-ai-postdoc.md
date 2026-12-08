@@ -1,7 +1,6 @@
 ---
 title: "Yinghao Ma to join the CMS as Research Associate in Music and AI"
 date: 2026-12-08
-draft: true
 summary: "We're delighted to announce that Yinghao Ma, a specialist in large language models for music, will join us in 2027 as our new Research Associate in Music and AI."
 image: "/images/people/yinghao-ma.jpg"
 ---
