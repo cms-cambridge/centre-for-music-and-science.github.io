@@ -2,6 +2,7 @@
 title: Gibbs Sampling with People
 date: 2020-01-01
 methods:
+- machine-learning
 - large-scale-online-experiments
 abstract: A core problem in cognitive science and machine learning is to understand
   how humans derive semantic representations from perceptual objects, such as color

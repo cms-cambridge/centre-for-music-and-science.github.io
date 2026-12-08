@@ -1,6 +1,8 @@
 ---
 title: 'VoiceMe: Personalized voice generation in TTS'
 date: 2022-01-01
+methods:
+- machine-learning
 # generated from bibtex; do not edit manually
 authors: van Rijn, P., Mertes, S., Schiller, D., Dura, P., Siuzdak, H., Harrison,
   P. M. C., André, E., & Jacoby, N.

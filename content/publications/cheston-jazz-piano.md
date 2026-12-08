@@ -1,6 +1,8 @@
 ---
 title: Machine learning of artistic fingerprints in jazz
 date: 2026-08-17
+methods:
+- machine-learning
 projects:
 - jazz
 # generated from bibtex; do not edit manually
