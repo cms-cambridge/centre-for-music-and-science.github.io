@@ -2,6 +2,8 @@
 title: An energy-based generative sequence model for testing sensory theories of Western
   harmony
 date: 2018-01-01
+methods:
+- machine-learning
 bibtex: |-
   @INPROCEEDINGS{Harrison2018-dq,
     title     = "An energy-based generative sequence model for testing sensory

@@ -1,6 +1,8 @@
 ---
 title: 'GlobalMood: A cross-cultural benchmark for music emotion recognition'
 date: 2025-01-01
+methods:
+- machine-learning
 projects:
 - emotions
 # generated from bibtex; do not edit manually

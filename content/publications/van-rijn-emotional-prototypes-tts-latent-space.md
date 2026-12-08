@@ -1,6 +1,8 @@
 ---
 title: Exploring emotional prototypes in a high dimensional TTS latent space
 date: 2021-01-01
+methods:
+- machine-learning
 bibtex: '@inproceedings{Rijn_2021, series={interspeech_2021}, title={Exploring Emotional
   Prototypes in a High Dimensional TTS Latent Space}, url={http://dx.doi.org/10.21437/Interspeech.2021-1538},
   DOI={10.21437/interspeech.2021-1538}, booktitle={Interspeech 2021}, publisher={ISCA},

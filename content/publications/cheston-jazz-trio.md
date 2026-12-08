@@ -2,6 +2,8 @@
 title: 'Jazz Trio Database: Automated timing annotation of jazz piano trio recordings
   processed using audio source separation'
 date: 2024-01-01
+methods:
+- machine-learning
 projects:
 - jazz
 # generated from bibtex; do not edit manually
