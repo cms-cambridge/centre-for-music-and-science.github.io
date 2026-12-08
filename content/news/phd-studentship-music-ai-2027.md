@@ -10,7 +10,7 @@ Priority topics include:
 
 * Aligning music generation and/or recommendation models with human preferences and values, using large-scale online experiments alongside psychological and cultural modelling;
 * Applying AI to large music corpora (audio or symbolic) to gain data-driven insights into musical style, structure, and history;
-* Using AI to simulate and estimate listener responses to music, e.g. emotion, beauty, and pleasure;
+* Using AI to simulate and predict listener responses to music, e.g. emotion, beauty, and pleasure;
 * Using AI to model the dynamics of music popularity through multimodal data (e.g. music audio, album art, social media, listening histories);
 * Using AI to support music learning, practice, and musicianship training;
 * AI-generated music in the real world: distribution, diversity, and listener perception.
