@@ -66,6 +66,12 @@ including the following:
 ### How to apply
 
 You should apply for the PhD in Music (see [centralised guidance](https://www.mus.cam.ac.uk/applicants/graduate/grad-how-to-apply)).
-If your topic fits, we recommend additionally applying for the PhD in
-[Human Inspired Artificial Intelligence](https://www.chia.cam.ac.uk/education/phd).
 Please make sure your research proposal matches one of the [advertised topics](#topics).
+
+If your project is primarily about music, please apply directly to the PhD in Music.
+If you would rather apply for the PhD in
+[Human Inspired Artificial Intelligence](https://www.chia.cam.ac.uk/education/phd) (CHIA),
+choose a project that is a good match to one of CHIA's primary research supervisors.
+Peter Harrison is listed as a potential co-supervisor for CHIA,
+and can help co-supervise the musical aspects of such a project.
+Note that CHIA's application deadline is earlier than ours (8 December 2026 for October 2027 entry).
