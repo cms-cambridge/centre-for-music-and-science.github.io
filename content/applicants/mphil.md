@@ -42,7 +42,7 @@ with some experience and enthusiasm about reading musicological literature.
 
 ### Cost
 
-The latest fees are on the [Postgraduate Finance page](https://www.postgraduate.study.cam.ac.uk/finance). For reference, for 2026-27 tuition fees were £16,109 for home students and £37,856 for international students, with estimated living costs of £14,895.
+The latest fees are on the [Postgraduate Finance page](https://www.postgraduate.study.cam.ac.uk/finance). For reference, for 2027–28 tuition fees for the MPhil in Music are £17,076 for home students and £41,733 for international students, with estimated living costs of £15,525 over nine months.
 
 ### Funding
 
