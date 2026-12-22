@@ -29,7 +29,7 @@ At least one of your work samples should be a write-up of an empirical research 
 
 ### Cost
 
-The latest fees are on the [Postgraduate Finance page](https://www.postgraduate.study.cam.ac.uk/finance). For reference, for 2024–25 tuition fees for the Music PhD were £9,858 for home students and £29,826 for international students, with estimated living costs of £18,625.
+The latest fees are on the [Postgraduate Finance page](https://www.postgraduate.study.cam.ac.uk/finance). For reference, for 2027–28 tuition fees for the Music PhD are £11,208 for home students and £33,876 for international students, with estimated living costs of £20,700.
 
 ### Funding
 
