@@ -49,6 +49,8 @@ The latest fees are on the [Postgraduate Finance page](https://www.postgraduate.
 MPhil funding is available, though highly competitive. Most applications go through a central University scheme; see [Funding Postgraduate Study](https://www.mus.cam.ac.uk/applicants/graduate/funding-graduate-study). To be eligible you typically need to apply well in advance,
 typically around a year in advance of your start date.
 
+Some Colleges also offer their own awards, which can depend on the Colleges you name in your application. If you'd like advice on this, or on any other part of your application, please [get in touch](#expressions-of-interest).
+
 Other schemes exist outside the central University route. One example relevant to US citizens is the [Churchill Scholarship](https://www.churchillscholarship.org/index.html).
 
 ## Applying

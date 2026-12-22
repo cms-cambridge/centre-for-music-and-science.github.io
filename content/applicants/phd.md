@@ -35,6 +35,8 @@ The latest fees are on the [Postgraduate Finance page](https://www.postgraduate.
 
 PhD funding is available but competitive. Many scholarships cover full tuition fees at the international rate and provide a stipend for living expenses. Most applications go through a central University scheme; see [Funding Postgraduate Study](https://www.mus.cam.ac.uk/applicants/graduate/funding-graduate-study). To be eligible you typically need to apply well in advance, typically around a year in advance of your start date.
 
+Some Colleges also offer their own awards, which can depend on the Colleges you name in your application. If you'd like advice on this, or on any other part of your application, please [get in touch](#expressions-of-interest).
+
 For October 2027 entry, we are also offering a dedicated [doctoral studentship in Music AI](/news/phd-studentship-music-ai-2027/); the application deadline is 6 January 2027.
 <!-- Remove this paragraph after the 6 January 2027 deadline. -->
 
