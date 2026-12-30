@@ -69,7 +69,7 @@
     {{ end }}
   {{ end }}
   {{ $matchedAliases := slice }}
-  {{ range $authorProfiles }}
+  {{ range (partial "publication-lab-authors.html" $authorProfiles) }}
     {{ range (default (slice) .Params.publication_names) }}
       {{ if and . (in $authors .) (not (in $matchedAliases .)) }}
         {{ $matchedAliases = $matchedAliases | append . }}

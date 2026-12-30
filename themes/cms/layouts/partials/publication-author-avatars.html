@@ -8,6 +8,7 @@
   {{ $linkProfiles = .linkProfiles }}
 {{ end }}
 {{ $authorProfiles := partial "resolve-publication-author-profiles.html" (dict "publication" $pub "site" $site) }}
+{{ $authorProfiles = partial "publication-lab-authors.html" $authorProfiles }}
 {{ if gt (len $authorProfiles) 0 }}
 <div class="{{ $wrapperClass }}" aria-label="{{ $label }}">
   {{ range $authorProfiles }}

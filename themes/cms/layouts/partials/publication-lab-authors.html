@@ -1,0 +1,9 @@
+{{- /* Keep external coauthors linked to their papers, but not styled as lab members. */ -}}
+{{- $lab := slice -}}
+{{- range . -}}
+  {{- $positions := .Params.positions | default (slice) -}}
+  {{- if or (not $positions) (where $positions "kind" "ne" "collaborator") -}}
+    {{- $lab = $lab | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $lab -}}
