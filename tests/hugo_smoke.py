@@ -8,6 +8,10 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from typing import Any
+
+import yaml
+from bs4 import BeautifulSoup
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -75,3 +79,9 @@ class HugoSiteSmokeTest(unittest.TestCase):
         path = self.public / relative
         self.assertTrue(path.is_file(), f"missing build output: {relative}")
         return path.read_text(encoding="utf-8")
+
+    def _soup(self, relative: str) -> BeautifulSoup:
+        return BeautifulSoup(self._read(relative), "html.parser")
+
+    def _front_matter(self, path: Path) -> dict[str, Any]:
+        return yaml.safe_load(path.read_text(encoding="utf-8").split("---", 2)[1])

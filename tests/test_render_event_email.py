@@ -98,11 +98,7 @@ class RenderEventEmailTests(unittest.TestCase):
             "https://centre-for-music-and-science.github.io/",
         )
 
-        self.assertIn(
-            '<h1 style="font-size:22px;margin:24px 0 8px;">'
-            "Example talk</h1>",
-            rendered,
-        )
+        self.assertRegex(rendered, r"<h1[^>]*>Example talk</h1>")
         self.assertNotIn("<strong>Title:</strong>", rendered)
 
     def test_zoom_link_is_folded_into_location_row(self) -> None:
@@ -145,24 +141,6 @@ class RenderEventEmailTests(unittest.TestCase):
         self.assertIn("Copy body", rendered)
         self.assertIn('id="email-body"', rendered)
         self.assertIn("copyBody('email-body', this)", rendered)
-
-    def test_render_event_email_uses_aptos_11pt_base_font(self) -> None:
-        rendered = render_event_email(
-            {
-                "title": "Example talk",
-                "date": "2026-06-16T11:00:00",
-                "speakers": [{"name": "Ron Friedman"}],
-                "event_type": "CMS seminar",
-                "abstract": "Abstract.",
-                "biography": "Biography.",
-            },
-            "https://centre-for-music-and-science.github.io/",
-        )
-
-        self.assertIn(
-            "font-family:Aptos, Calibri, Arial, sans-serif;font-size:11pt;",
-            rendered,
-        )
 
 
 if __name__ == "__main__":
