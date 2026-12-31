@@ -217,9 +217,12 @@ To run repository maintenance scripts and tests:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r scripts/requirements.txt
+pip install -r scripts/requirements.txt pytest
 pytest tests
 ```
+
+GitHub also runs the tests on every push (`.github/workflows/tests.yml`). A failure is
+flagged on the commit but doesn't stop the site from being published.
 
 ## Production build
 
