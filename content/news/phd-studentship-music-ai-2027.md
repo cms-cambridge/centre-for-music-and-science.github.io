@@ -1,10 +1,10 @@
 ---
 title: "PhD studentship in Music AI (deadline 6 January 2027)"
 date: 2026-12-08
-summary: "We are offering a three-year doctoral studentship in Music AI at the Centre for Music and Science, starting in October 2027. Applications close on 6 January 2027."
+summary: "We are offering a three-year, full-time doctoral studentship in Music AI at the Centre for Music and Science, starting in October 2027. Applications close on 6 January 2027."
 ---
 
-We are pleased to offer a three-year doctoral studentship to support PhD study on a topic in Music AI. The student will be hosted within the Centre for Music and Science (CMS) at the Faculty of Music. The CMS is a vibrant and friendly community of music cognition and AI researchers, with access to computing resources, research seminars, and many collaboration opportunities across the University, including the Department of Computer Science and Technology, the Centre for Human-Inspired Artificial Intelligence (CHIA), and the Leverhulme Centre for the Future of Intelligence.
+We are pleased to offer a three-year, full-time doctoral studentship to support PhD study on a topic in Music AI. The student will be hosted within the Centre for Music and Science (CMS) at the Faculty of Music. The CMS is a vibrant and friendly community of music cognition and AI researchers, with access to computing resources, research seminars, and many collaboration opportunities across the University, including the Department of Computer Science and Technology, the Centre for Human-Inspired Artificial Intelligence (CHIA), and the Leverhulme Centre for the Future of Intelligence.
 
 Priority topics include:
 
